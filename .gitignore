@@ -1,0 +1,38 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Uploads
+uploads/
+
+# Flutter
+cloud_touring_desktop/build/
+.dart_tool/
+
+# Models (large files)
+models/
+
+# Temp files
+temp_*
+~$*
+
+# Work files
+work/
+
+# Downloads
+downloads/
